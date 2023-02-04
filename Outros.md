@@ -1,0 +1,3 @@
+**Outros**
+
+[TUDO SOBRE COMO MANIPULAR E EXTRAIR TEXTOS NO POWER APPS COM POWER FX O GUIA COMPLETO](https://www.youtube.com/watch?v=qI4JmwlVMgU) <br>
