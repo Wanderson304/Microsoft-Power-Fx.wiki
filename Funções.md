@@ -4,3 +4,4 @@
 [Master Microsoft Power Apps Table functions](https://www.udemy.com/course/master-microsoft-power-apps-table-functions/)<br>
 [How to use PATCH Function in Power Apps | Insert and Update data](https://www.youtube.com/watch?v=BzZ0a3zRFUk&list=PLTyFh-qDKAiGn-JpnSOIrdIhT6dgyWtaJ) <br> 
 [DELEGAÇÃO E FILTROS NO POWER APPS "A DESMISTIFICAÇÃO" | FUNÇÕES DELEGÁVEIS SORT, FILTER E LOOKUP](https://www.youtube.com/watch?v=HvKgkfGYh50) <br>
+[O QUE SÃO AS NAMED FORMULAS NO POWER APPS O FIM DO ONSTART E O FUTURO DO POWER FX](https://www.youtube.com/watch?v=d_5LbHeNetA) <br>
