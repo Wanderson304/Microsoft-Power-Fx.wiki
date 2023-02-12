@@ -10,3 +10,4 @@
 **Outros**
 
 [PowerApps Get Current User (ID, EMail, Department, Location, Photo, etc)](https://www.spguides.com/powerapps-get-current-user-email/) <br>
+[Get specific character from text](https://powerusers.microsoft.com/t5/Building-Power-Apps/User-Email-with-split/td-p/642023) <br>
