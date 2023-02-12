@@ -6,3 +6,7 @@
 [PRINCIPAIS TRUQUES E FUNÇÕES PARA FAZER CÁLCULOS NO POWER APPS](https://www.youtube.com/watch?v=cRFXKLQvsmY&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7&index=10) <br>
 [DELEGAÇÃO E FILTROS NO POWER APPS "A DESMISTIFICAÇÃO" | FUNÇÕES DELEGÁVEIS SORT, FILTER E LOOKUP](https://www.youtube.com/watch?v=HvKgkfGYh50) <br>
 [O QUE SÃO AS NAMED FORMULAS NO POWER APPS O FIM DO ONSTART E O FUTURO DO POWER FX](https://www.youtube.com/watch?v=d_5LbHeNetA) <br>
+
+**Outros**
+
+[PowerApps Get Current User (ID, EMail, Department, Location, Photo, etc)](https://www.spguides.com/powerapps-get-current-user-email/) <br>
