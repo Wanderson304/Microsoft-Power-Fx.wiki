@@ -12,6 +12,7 @@
 [Função de Teste Lógico (IF)](https://www.youtube.com/watch?v=uhYUHp_C8gU&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=14) <br>
 [Funções de Operadores Lógicos](https://www.youtube.com/watch?v=ylYiwgbDkzE&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=15) <br>
 [Funções de Arredondamento](https://www.youtube.com/watch?v=pD2NlxSuHho&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=16) <br>
+[Função Notify ()](https://www.youtube.com/watch?v=rN6Lp-fqnzQ&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=17) <br>
 
 [POWER APPS - AS 33 PRINCIPAIS FUNÇÕES DO POWERAPPS](https://www.youtube.com/watch?v=cIOT7vCVeCk&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7&index=6) <br>
 [Master Microsoft Power Apps Table functions](https://www.udemy.com/course/master-microsoft-power-apps-table-functions/)<br>
