@@ -9,6 +9,7 @@
 [Funções de Extração de Texto](https://www.youtube.com/watch?v=ectXyx7-jNw&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=11) <br>
 [Funções de Extração de Data e Hora](https://www.youtube.com/watch?v=KANhiJUQRqI&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=12) <br>
 [Funções de Manipulação de Datas](https://www.youtube.com/watch?v=ay-_OjYbBtk&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=13) <br>
+[Função de Teste Lógico (IF)](https://www.youtube.com/watch?v=uhYUHp_C8gU&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=14) <br>
 
 [POWER APPS - AS 33 PRINCIPAIS FUNÇÕES DO POWERAPPS](https://www.youtube.com/watch?v=cIOT7vCVeCk&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7&index=6) <br>
 [Master Microsoft Power Apps Table functions](https://www.udemy.com/course/master-microsoft-power-apps-table-functions/)<br>
