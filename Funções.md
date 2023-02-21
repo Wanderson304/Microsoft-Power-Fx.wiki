@@ -8,6 +8,8 @@
 [Funções de Validação](https://www.youtube.com/watch?v=gNINSRgj5FI&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=10) <br>
 [Funções de Extração de Texto](https://www.youtube.com/watch?v=ectXyx7-jNw&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=11) <br>
 [Funções de Extração de Data e Hora](https://www.youtube.com/watch?v=KANhiJUQRqI&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=12) <br>
+[Funções de Manipulação de Datas](https://www.youtube.com/watch?v=ay-_OjYbBtk&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=13) <br>
+
 [POWER APPS - AS 33 PRINCIPAIS FUNÇÕES DO POWERAPPS](https://www.youtube.com/watch?v=cIOT7vCVeCk&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7&index=6) <br>
 [Master Microsoft Power Apps Table functions](https://www.udemy.com/course/master-microsoft-power-apps-table-functions/)<br>
 [How to use PATCH Function in Power Apps | Insert and Update data](https://www.youtube.com/watch?v=BzZ0a3zRFUk&list=PLTyFh-qDKAiGn-JpnSOIrdIhT6dgyWtaJ) <br> 
