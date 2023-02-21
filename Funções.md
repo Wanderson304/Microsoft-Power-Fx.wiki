@@ -5,6 +5,7 @@
 [POWER APPS - AS 33 PRINCIPAIS FUNÇÕES DO POWERAPPS](https://www.youtube.com/watch?v=cIOT7vCVeCk&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7&index=6) <br>
 [Master Microsoft Power Apps Table functions](https://www.udemy.com/course/master-microsoft-power-apps-table-functions/)<br>
 [How to use PATCH Function in Power Apps | Insert and Update data](https://www.youtube.com/watch?v=BzZ0a3zRFUk&list=PLTyFh-qDKAiGn-JpnSOIrdIhT6dgyWtaJ) <br> 
+[Funções de Agregação](https://www.youtube.com/watch?v=pYQbbrHGH3k&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=7) <br>
 [PRINCIPAIS TRUQUES E FUNÇÕES PARA FAZER CÁLCULOS NO POWER APPS](https://www.youtube.com/watch?v=cRFXKLQvsmY&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7&index=10) <br>
 [DELEGAÇÃO E FILTROS NO POWER APPS "A DESMISTIFICAÇÃO" | FUNÇÕES DELEGÁVEIS SORT, FILTER E LOOKUP](https://www.youtube.com/watch?v=HvKgkfGYh50) <br>
 [O QUE SÃO AS NAMED FORMULAS NO POWER APPS O FIM DO ONSTART E O FUTURO DO POWER FX](https://www.youtube.com/watch?v=d_5LbHeNetA) <br>
