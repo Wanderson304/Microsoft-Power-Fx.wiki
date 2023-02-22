@@ -16,6 +16,7 @@
 [Funções de Navegação](https://www.youtube.com/watch?v=AuqD5HCd8Ys&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=18) <br>
 [Funções de Credenciais](https://www.youtube.com/watch?v=OZGmxVMfLOU&list=PLDUa2NNytcFJFMKj86Hu6zWFRt2Lsvry5&index=19) <br>
 
+[Usar fórmulas básicas para criar aplicativos de tela do Power Apps melhores](https://learn.microsoft.com/pt-br/training/paths/use-basic-formulas-powerapps-canvas-app/) <br>
 [POWER APPS - AS 33 PRINCIPAIS FUNÇÕES DO POWERAPPS](https://www.youtube.com/watch?v=cIOT7vCVeCk&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7&index=6) <br>
 [Master Microsoft Power Apps Table functions](https://www.udemy.com/course/master-microsoft-power-apps-table-functions/)<br>
 [How to use PATCH Function in Power Apps | Insert and Update data](https://www.youtube.com/watch?v=BzZ0a3zRFUk&list=PLTyFh-qDKAiGn-JpnSOIrdIhT6dgyWtaJ) <br> 
