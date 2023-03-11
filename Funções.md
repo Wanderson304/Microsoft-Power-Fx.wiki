@@ -30,4 +30,4 @@
 [Grab one of the User() function name](https://powerusers.microsoft.com/t5/Building-Power-Apps/User-Email-with-split/td-p/642023) <br>
 [How To Create A Popup Message Or Alert Box In PowerApps](https://www.c-sharpcorner.com/article/how-to-create-a-popup-message-or-alert-box-in-powerapps/) <br>
 [Como criar Pop-up no Power Apps](https://www.youtube.com/watch?v=mm_GrjftpIw) <br>
-[Funções de Data](Day, Month, Year, Hour, Minute, Second, and Weekday functions in Power Apps) <br>
+[Funções de Data e Hora](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-datetime-parts) <br>
