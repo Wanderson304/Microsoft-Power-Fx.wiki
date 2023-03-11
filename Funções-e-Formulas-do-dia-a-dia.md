@@ -19,5 +19,8 @@ Proper(Last(Split(User().FullName, " ")).Value)
 
 **Date**
 
+_That concatena the date current._ - [Fonte 1](https://www.enjoysharepoint.com/get-current-date-in-power-apps/) / [Fonte 2](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-datetime-parts) <br>
+"Data " & Day( Now() ) & "/" & Month( Now() ) & "/" & Year( Now() ) <br>
+
 _That returns the current date._ - [Fonte 1](https://www.enjoysharepoint.com/get-current-date-in-power-apps/) / [Fonte 2](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-datetime-parts) <br>
 Today() <br>
