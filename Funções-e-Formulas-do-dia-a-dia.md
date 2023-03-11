@@ -24,3 +24,6 @@ _That concatena the date current._ - [Fonte 1](https://www.enjoysharepoint.com/g
 
 _That returns the current date._ - [Fonte 1](https://www.enjoysharepoint.com/get-current-date-in-power-apps/) / [Fonte 2](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-datetime-parts) <br>
 Today() <br>
+
+_Format date item ThisItem from a gallery_ - [Fonte](http://bret-tech.com/formatting-dates-in-power-apps/) <br>
+Text(ThisItem.Data, "[$-pt-BR]dd/mm/yyyy") <br>
